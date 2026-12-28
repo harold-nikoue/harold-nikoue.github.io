@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- HAN favicon: tab-size version of HAN_logo_v3. Created using Anthropic Claude. -->
+  <rect width="32" height="32" fill="#FFFFFF"/>
+  <!-- H -->
+  <path fill="#000000" d="M2,4h2v10h4V4h2v24H8V16H4v12H2z"/>
+  <!-- A -->
+  <path fill="#8F0E12" d="M12,28V6h2V4h4v2h2v22h-2V18h-4v10zM14,16h4V6h-4z"/>
+  <!-- N -->
+  <path fill="#0B2F6B" d="M22,4h2v24h-2zM28,4h2v24h-2z"/>
+  <path fill="#0B2F6B" d="M22,4h3l5,24h-3z"/>
+</svg>

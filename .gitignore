@@ -1,0 +1,10 @@
+_site
+.sass-cache
+.jekyll-cache
+.jekyll-metadata
+vendor
+
+# Local-only files, not for the public repo
+_archive/
+_assets/
+.DS_Store
